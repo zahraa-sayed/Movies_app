@@ -1,0 +1,18 @@
+import 'package:flutter/material.dart';
+import 'package:moviies_app/core/resources/colors_manager.dart';
+
+class HomeTab extends StatelessWidget {
+  const HomeTab({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: ColorsManager.primaryColor,
+      body: Column(
+        children: [
+          Text("Home")
+        ],
+      ),
+    );
+  }
+}
